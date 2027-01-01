@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circular Global Brands LLC — Consumer Software</title>
+<meta name="description" content="Circular Global Brands LLC is an independent software company based in Orlando, Florida. We build focused consumer apps and web products, including RingFair, KitBonus and MahjPurse.">
+<style>
+  :root { --ink:#131a22; --muted:#5a6a76; --line:#e3e8ec; --bg:#ffffff; --soft:#f5f7f8; --accent:#ff9900; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; padding-top:22px; padding-bottom:22px; }
+  .brand { font-weight:800; letter-spacing:.14em; font-size:15px; }
+  .brand span { color:var(--accent); }
+  nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:26px; }
+  nav a:hover { color:var(--ink); }
+  .hero { padding:84px 0 64px; }
+  .hero h1 { font-size:42px; line-height:1.15; font-weight:800; letter-spacing:-.01em; max-width:640px; }
+  .hero p { margin-top:20px; font-size:19px; color:var(--muted); max-width:600px; }
+  section { padding:52px 0; border-top:1px solid var(--line); }
+  h2 { font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-bottom:22px; }
+  .about p { font-size:17px; max-width:680px; }
+  .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
+  .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:24px; }
+  .card img.mark { height:46px; width:auto; max-width:100%; display:block; margin-bottom:16px; }
+  .card h3 { font-size:18px; margin-bottom:8px; }
+  .card p { font-size:14.5px; color:var(--muted); margin-bottom:14px; }
+  .card a { font-size:14px; font-weight:600; color:var(--ink); text-decoration:none; border-bottom:2px solid var(--accent); }
+  .contact p { font-size:16px; }
+  .contact a { color:var(--ink); }
+  footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:13.5px; }
+  @media (max-width:560px){ .hero h1{font-size:32px} nav{display:none} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">CIRCULAR<span>&nbsp;GLOBAL&nbsp;BRANDS</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Small software, built with care.</h1>
+    <p>Circular Global Brands LLC is an independent software company based in Orlando, Florida. We design and build focused consumer apps and web products — one job each, done well.</p>
+  </div>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>We are a small, independent studio. Our products start from tools people already love, and aim to be the friendlier, better-crafted version: clear pricing, honest design, and respect for the user's time. Circular Global Brands LLC operates its products worldwide from the United States.</p>
+  </section>
+
+  <section id="products">
+    <h2>Products</h2>
+    <div class="products">
+      <div class="card">
+        <img class="mark" src="assets/ringfair-icon.svg" alt="RingFair logo">
+        <h3>RingFair</h3>
+        <p>A ringtone studio for Android and iOS: turn your own music into ringtones, with an original tones catalog and gift cards for friends.</p>
+        <a href="https://ringfair.app">ringfair.app</a>
+      </div>
+      <div class="card">
+        <img class="mark" src="assets/kitbonus-logo.png" alt="KitBonus logo">
+        <h3>KitBonus</h3>
+        <p>The first destination dedicated entirely to promotional kits and gift sets — every kit in one place, with checked-value math before you buy.</p>
+        <a href="https://kitbonus.com">kitbonus.com</a>
+      </div>
+      <div class="card">
+        <img class="mark" src="assets/mahjpurse-icon.svg" alt="MahjPurse logo">
+        <h3>MahjPurse</h3>
+        <p>A friendly scorekeeper for American mahjong: scores, purse and game history for your group, without the paper slips.</p>
+        <span style="font-size:14px;font-weight:600;border-bottom:2px solid var(--accent);">Coming soon</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>
+      Circular Global Brands LLC<br>
+      7345 W Sand Lake Rd, Ste 210<br>
+      Orlando, FL 32819, United States<br><br>
+      Email: <a href="mailto:pablo@circularglobalbrands.com">pablo@circularglobalbrands.com</a><br>
+      Phone: +1 (786) 460-6790
+    </p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2027 Circular Global Brands LLC. All rights reserved.</div>
+</footer>
+</body>
+</html>
