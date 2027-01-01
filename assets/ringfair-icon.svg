@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- RingFair bell icon: 17 amber waveform bars whose silhouette forms a bell dome, with the clapper dot below. Generated from the approved store icon source (icon-fonte.py): dark brand background #0E0D0B with a warm amber radial glow, bars/clapper #F5B942. Geometry scaled 4:1 from the 2048px master. -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="47%" r="52%">
+      <stop offset="0%" stop-color="#4a3410"/>
+      <stop offset="100%" stop-color="#0e0d0b"/>
+    </radialGradient>
+    <clipPath id="icon-clip">
+      <rect width="512" height="512" rx="112"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon-clip)">
+    <rect width="512" height="512" fill="#0e0d0b"/>
+    <rect width="512" height="512" fill="url(#glow)" opacity="0.9"/>
+  </g>
+  <g fill="#f5b942">
+    <rect x="56.00" y="341.98" width="16" height="24.10" rx="8"/>
+    <rect x="80.00" y="324.15" width="16" height="41.93" rx="8"/>
+    <rect x="104.00" y="298.32" width="16" height="67.76" rx="8"/>
+    <rect x="128.00" y="264.37" width="16" height="101.71" rx="8"/>
+    <rect x="152.00" y="224.28" width="16" height="141.80" rx="8"/>
+    <rect x="176.00" y="182.46" width="16" height="183.62" rx="8"/>
+    <rect x="200.00" y="145.23" width="16" height="220.85" rx="8"/>
+    <rect x="224.00" y="119.36" width="16" height="246.72" rx="8"/>
+    <rect x="248.00" y="110.08" width="16" height="256.00" rx="8"/>
+    <rect x="272.00" y="119.36" width="16" height="246.72" rx="8"/>
+    <rect x="296.00" y="145.23" width="16" height="220.85" rx="8"/>
+    <rect x="320.00" y="182.46" width="16" height="183.62" rx="8"/>
+    <rect x="344.00" y="224.28" width="16" height="141.80" rx="8"/>
+    <rect x="368.00" y="264.37" width="16" height="101.71" rx="8"/>
+    <rect x="392.00" y="298.32" width="16" height="67.76" rx="8"/>
+    <rect x="416.00" y="324.15" width="16" height="41.93" rx="8"/>
+    <rect x="440.00" y="341.98" width="16" height="24.10" rx="8"/>
+    <circle cx="256" cy="409.60" r="15.5"/>
+  </g>
+</svg>
